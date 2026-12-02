@@ -5,8 +5,31 @@
 // exactly like CMS posts. Each entry uses the same shape as the CMS response.
 // `main_image` is an imported asset URL, which cmsImage() leaves untouched.
 import ciigVpElect from "../assets/purpleinsight/ciig-vp-elect.jpeg";
+import ntcaCustomerServiceAward from "../assets/purpleinsight/ntca-2026-customer-service-award.jpeg";
 
 export const LOCAL_INSIGHTS = [
+    {
+        id: "coronation-insurance-ghana-wins-customer-service-digital-experience-award-2026",
+        caption: "Coronation Insurance Ghana Wins Excellence in Customer Service and Digital Experience Award at National Technology & Communications Awards 2026",
+        excerpt: "Coronation Insurance Ghana Ltd has been honoured with the Excellence in Customer Service and Digital Experience Award at the National Technology & Communications Awards 2026.",
+        category: "Awards & Recognition",
+        // Optional per-post SEO; the detail pages fall back to their defaults.
+        seo_title: "Coronation Insurance Ghana Wins Customer Service and Digital Experience Award 2026",
+        meta_description: "Coronation Insurance Ghana wins the Excellence in Customer Service and Digital Experience Award at the National Technology & Communications Awards 2026.",
+        main_image: ntcaCustomerServiceAward,
+        pdf_file: null,
+        created_at: "2026-12-02T09:00:00Z",
+        body: `
+<p>Coronation Insurance Ghana Ltd has been honoured with the Excellence in Customer Service and Digital Experience Award at the National Technology &amp; Communications Awards 2026, in recognition of its commitment to delivering exceptional customer experiences through innovation, technology and responsive service.</p>
+<p>The award underscores the company's continued efforts to leverage digital solutions to make insurance more accessible, convenient and seamless for individuals and businesses across Ghana.</p>
+<p>At Coronation Insurance Ghana, customer experience is at the heart of how we do business. We continuously explore and invest in innovative digital solutions that simplify processes, enhance service delivery and provide customers with greater convenience and flexibility in accessing our services.</p>
+<p>Key initiatives driving this commitment include eCoronation (<a href="https://www.ecoronation.com" target="_blank" rel="noopener noreferrer">www.ecoronation.com</a>), our online insurance self-service platform, which enables customers to conveniently access insurance services digitally. This is complemented by our dedicated online claims portal, which provides an additional channel for customers to engage with us and access claims-related services. We have also strengthened our digital distribution capabilities through our integration with the MTN MoMo App, enabling customers to conveniently purchase Business Protection Insurance through the platform.</p>
+<p>Beyond digital innovation, Coronation Insurance Ghana remains committed to building a strong customer-centric culture, continuously improving customer touchpoints and ensuring that customers receive timely, efficient and reliable support at every stage of their insurance journey.</p>
+<p>This recognition reflects the collective dedication of our employees, partners and stakeholders, whose contributions continue to advance our ambition of delivering superior customer experiences and creating lasting value for our customers.</p>
+<p>As we celebrate this achievement, we remain focused on pushing the boundaries of innovation, strengthening our digital capabilities and evolving our service delivery to meet the changing needs and expectations of our customers.</p>
+<p><strong>At Coronation Insurance Ghana, what matters to you, matters to us.</strong></p>
+`.trim(),
+    },
     {
         id: "dr-yaw-adom-boateng-ciig-vice-president-elect",
         caption: "Coronation Insurance Ghana MD, Dr Yaw Adom-\u2060Boateng, Earns Top CIIG Leadership Role",
