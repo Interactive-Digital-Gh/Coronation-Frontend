@@ -96,8 +96,8 @@ const RedDetailOne = () => {
     return (
         <div className="overflow-hidden">
             <SEO
-                title="Corporate Insurance Insights | Coronation Insurance Ghana"
-                description="Read in-depth corporate insurance articles, business news and expert insights from Coronation Insurance Ghana."
+                title={articleDetails.seo_title || "Corporate Insurance Insights | Coronation Insurance Ghana"}
+                description={articleDetails.meta_description || "Read in-depth corporate insurance articles, business news and expert insights from Coronation Insurance Ghana."}
                 keywords="corporate insurance article, business insurance insights Ghana"
             />
             <div className="relative overflow-hidden bg-black">

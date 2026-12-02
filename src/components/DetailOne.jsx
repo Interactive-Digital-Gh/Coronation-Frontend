@@ -103,8 +103,8 @@ const DetailOne = () => {
     return (
         <div className="overflow-hidden">
             <SEO
-                title="Insurance Insights | Coronation Insurance Ghana"
-                description="Read in-depth insurance articles, news and expert insights from Coronation Insurance Ghana."
+                title={articleDetails.seo_title || "Insurance Insights | Coronation Insurance Ghana"}
+                description={articleDetails.meta_description || "Read in-depth insurance articles, news and expert insights from Coronation Insurance Ghana."}
                 keywords="insurance article, Coronation Insurance insights, insurance news Ghana"
             />
             <div className="relative overflow-hidden bg-black">
