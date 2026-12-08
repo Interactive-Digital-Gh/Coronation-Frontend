@@ -6,8 +6,35 @@
 // `main_image` is an imported asset URL, which cmsImage() leaves untouched.
 import ciigVpElect from "../assets/purpleinsight/ciig-vp-elect.jpeg";
 import ntcaCustomerServiceAward from "../assets/purpleinsight/ntca-2026-customer-service-award.jpeg";
+import iso9001Certification from "../assets/purpleinsight/iso-9001-2015-certification.jpeg";
 
 export const LOCAL_INSIGHTS = [
+    {
+        id: "coronation-insurance-ghana-achieves-iso-9001-2015-certification",
+        caption: "Coronation Insurance Ghana Ltd Achieves ISO 9001:2015 Quality Management System Certification",
+        excerpt: "Certification underscores the company's commitment to operational excellence, quality assurance and the continuous improvement of its insurance services.",
+        category: "Awards & Recognition",
+        seo_title: "Coronation Insurance Ghana Achieves ISO 9001:2015 Certification",
+        meta_description: "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification, affirming its commitment to quality and operational excellence.",
+        main_image: iso9001Certification,
+        pdf_file: null,
+        created_at: "2026-12-08T09:00:00Z",
+        body: `
+<p><em>Certification underscores the company's commitment to operational excellence, quality assurance and the continuous improvement of its insurance services.</em></p>
+<p><strong>ACCRA, GHANA:</strong> Coronation Insurance Ghana Ltd has achieved the ISO 9001:2015 Quality Management System Certification, an important corporate milestone that affirms the company's commitment to maintaining internationally recognised quality management standards across its insurance operations.</p>
+<p>The certification follows an assessment and registration by TNV Global Limited, confirming that Coronation Insurance Ghana's Quality Management System conforms to the requirements of the ISO 9001:2015 standard.</p>
+<p>The certification scope covers the provision of General and Special-Risk Insurance Services, including product development, underwriting, risk assessment, policy administration, customer service, claims management and settlement for Property, Fire, Marine, Goods-in-Transit and Risk Insurance products delivered through Bancassurance, Brokers and Agents.</p>
+<p>ISO 9001:2015 is an internationally recognised standard that establishes requirements for effective quality management systems. Its framework supports organisations in strengthening process controls, improving operational consistency, meeting customer and applicable regulatory requirements, and institutionalising continuous improvement.</p>
+<p>For Coronation Insurance Ghana LTD, achieving this certification represents a formal recognition of its commitment to embedding quality management principles across its core business functions. It reinforces the importance of clearly defined operational processes, effective management controls, accountability and the consistent application of established quality standards throughout the insurance value chain.</p>
+<p>The certification further demonstrates the company's commitment to maintaining disciplined operational practices across its underwriting, risk assessment, policy administration and claims management functions. These are critical areas of insurance operations where process integrity, accuracy and consistency contribute significantly to service quality and stakeholder confidence.</p>
+<p>Commenting on the significance of the achievement, the company noted that the certification reflects its broader commitment to strengthening institutional standards and ensuring that quality remains an integral consideration in its business processes and service delivery.</p>
+<p>The achievement is also a reflection of the collective efforts of the company's leadership and employees in supporting the implementation and maintenance of a structured Quality Management System. It reinforces the organization’s focus on operational accountability, process effectiveness and a sustained culture of performance improvement.</p>
+<p>Coronation Insurance Ghana LTD acknowledges that certification represents an ongoing responsibility rather than a final destination. The company remains committed to maintaining the requirements of the ISO 9001:2015 standard through continuous monitoring, performance evaluation and the systematic improvement of its Quality Management System.</p>
+<p>The certification was initially registered on 16 November 2026 and is valid until 15 November 2029, subject to the applicable certification and surveillance requirements.</p>
+<p>This milestone further strengthens Coronation Insurance Ghana's institutional commitment to quality, reinforcing its determination to deliver reliable insurance services and maintain the confidence of its customers, intermediaries, corporate partners and other stakeholders.</p>
+<p>Coronation Insurance Ghana LTD remains committed to upholding the highest standards of quality management and operational excellence in the delivery of its insurance services.</p>
+`.trim(),
+    },
     {
         id: "coronation-insurance-ghana-wins-customer-service-digital-experience-award-2026",
         caption: "Coronation Insurance Ghana Wins Excellence in Customer Service and Digital Experience Award at National Technology & Communications Awards 2026",
